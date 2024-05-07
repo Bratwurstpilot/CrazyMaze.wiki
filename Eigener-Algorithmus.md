@@ -1,1 +1,1 @@
-# Eigener Algorithmus
+# Integriere deinen eigenen Algorithmus
