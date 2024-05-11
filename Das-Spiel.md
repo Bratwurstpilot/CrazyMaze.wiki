@@ -14,8 +14,8 @@ Neben menschlichen Spielern kann man auch gegen Bots antreten. Man kann auch Bot
 ## Funktionsweise
 ### Python und Pygame: 
 Das Spiel wurde mithilfe der Programmiersprache Python und des Pygame-Frameworks entwickelt, was eine einfache Entwicklung und eine ansprechende Grafik ermöglicht.
-Labyrinthgenerierung: 
-### Das Labyrinth wird zufällig generiert, um jedes Spiel einzigartig zu machen. Dies geschieht mithilfe von Algorithmen zur Labyrinthgenerierung wie dem "Randomized Prim's Algorithm".
+### Labyrinthgenerierung: 
+Das Labyrinth wird zufällig generiert, um jedes Spiel einzigartig zu machen. Dies geschieht mithilfe von Algorithmen zur Labyrinthgenerierung wie dem "Randomized Prim's Algorithm".
 ### Spielersteuerung: 
 Spieler können ihre Spielfiguren mithilfe von Tastatureingaben steuern, um sich im Labyrinth zu bewegen und Münzen zu sammeln. Die Nutzung von Teleportern erfolgt ebenfalls über Tastatureingaben.
 ### Kollisionserkennung: 
