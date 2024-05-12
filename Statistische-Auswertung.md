@@ -1,4 +1,4 @@
-## Statistische Auswertung der Algorithmen
+# Statistische Auswertung der Algorithmen
 
 ## Methodik zur Auswertung
 
