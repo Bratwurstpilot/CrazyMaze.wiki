@@ -1,24 +1,11 @@
-# Wie funktioniert das Spiel
+# Algorithmus: Traveling Salesman Problem
 
-## Grundprinzip
-Grundprinzip
-"Crazy Maze" ist ein Labyrinthspiel, das in Python mit dem Pygame-Framework entwickelt wurde. Das Ziel des Spiels ist es, das Labyrinth zu durchqueren, Münzen zu sammeln und den Startpunkt des Gegners zu erreichen. Spieler können auch optional Teleporter nutzen, um sich im Labyrinth zu bewegen.
-## Spielregeln
-### Ziel: 
-Das Ziel jedes Spielers ist es, das Labyrinth zu durchqueren und den Startpunkt des Gegners zu erreichen, während man Münzen sammelt und den Ausgang findet.
-### Münzen: 
-Im Labyrinth sind Münzen verteilt, die die Spieler sammeln können. Der erste Spieler, der eine Münze erreicht, erhält Bonusmünzen.
-Teleporter: Spieler haben die Möglichkeit, Teleporter im Labyrinth zu nutzen, um sich schneller fortzubewegen. Die Nutzung der Teleporter ist optional und erfordert strategisches Denken.
-### Bots: 
-Neben menschlichen Spielern kann man auch gegen Bots antreten. Man kann auch Bots gegen Bots spielen lassen.
-## Funktionsweise
-### Python und Pygame: 
-Das Spiel wurde mithilfe der Programmiersprache Python und des Pygame-Frameworks entwickelt, was eine einfache Entwicklung und eine ansprechende Grafik ermöglicht.
-### Labyrinthgenerierung: 
-Das Labyrinth wird zufällig generiert, um jedes Spiel einzigartig zu machen. Dies geschieht mithilfe von Algorithmen zur Labyrinthgenerierung wie dem "Randomized Prim's Algorithm".
-### Spielersteuerung: 
-Spieler können ihre Spielfiguren mithilfe von Tastatureingaben steuern, um sich im Labyrinth zu bewegen und Münzen zu sammeln. Die Nutzung von Teleportern erfolgt ebenfalls über Tastatureingaben.
-### Kollisionserkennung: 
-Das Spiel überwacht ständig die Position der Spieler und überprüft auf Kollisionen mit Münzen, Teleportern und dem Startpunkt des Gegners.
-### Punkte und Gewinner: 
-Spieler erhalten Punkte für das Sammeln von Münzen, das Erreichen des Ausgangs und das Erreichen des Startpunkts des Gegners. Der Spieler mit den meisten Punkten gewinnt das Spiel.
+## Grundprinzip 
+
+Der TSP-Solver Bot spannt das Labyrinth als Graphproblem des Travelling Salesman Problem (TSP) auf. Aufgrund der NP-Vollständigkeit des TSP ist eine naiv generierte Lösung ein nicht performanter Ansatz, der in seiner Komplexität exponentiell ansteigt. Um eine Lösung performant zu erzeugen, wird hierbei ein evolutionärer Algorithmus benutzt. Dieser ist in der Spielversion
+
+## Erweitertes Verhalten
+
+## Probleme
+
+## Verbesserungen
