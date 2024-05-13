@@ -31,3 +31,10 @@ Füge in der Funktion weiterführend folgendes hinzu:
       return [<Bildpfade>]`
 
 ## Datei Create
+
+Füge in der Funktion weiterführend folgendes hinzu:
+
+`if gameInfo.player[player] == 2:
+            object.entities[-(player)].getTextureComponent().setTextureSet(["Source/Game/Files/Echse_1.png", "Source/Game/Files/Echse_2.png"], (450,450), reflectX=bool(player))
+            object.entities[-(player)].positionX = 230 * (1-player) + 1240 * player
+            object.entities[-(player)].positionY = 260`
