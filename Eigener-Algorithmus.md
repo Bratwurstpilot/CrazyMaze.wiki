@@ -11,8 +11,8 @@ Füge in der Funktion weiterführend folgendes hinzu:
 
 
 Füge in der Funktion weiterführend folgendes hinzu:
-elif gameInfo == <weiterführende Zahl>: 
-      return [<Bildpfade>]
+`elif gameInfo == <weiterführende Zahl>: 
+      return [<Bildpfade>]`
 
 ## Datei Tournament
 
