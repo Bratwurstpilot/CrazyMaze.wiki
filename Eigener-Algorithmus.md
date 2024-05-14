@@ -51,5 +51,5 @@ Füge in der Funktion weiterführend folgendes hinzu:
 
 `if gameInfo.player[player] == <weiterführende nummer>:
             object.entities[-(player)].getTextureComponent().setTextureSet([<Bilderpfade>], (450,450), reflectX=bool(player))
-            object.entities[-(player)].positionX = 230 * (1-player) + 1240 * player <anpassung möglich>
-            object.entities[-(player)].positionY = 260`
+            object.entities[-(player)].positionX = 230 * (1-player) + 1240 * player #Bild mittig ausrichten
+            object.entities[-(player)].positionY = 260` #Bild mittig ausrichten
