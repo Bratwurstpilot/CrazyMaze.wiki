@@ -1,4 +1,4 @@
-# Algorithmus: Traveling Salesman Problem
+# Algorithmus: Travelling Salesman Problem
 
 ## Grundprinzip 
 
