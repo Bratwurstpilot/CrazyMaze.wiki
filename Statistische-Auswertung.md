@@ -11,3 +11,4 @@ Um die Fairness des Spiels zu gewährleisten, wurden Daten aus 2x1000 Spielen mi
 ## Erweiterter A* vs TSP 
 
 Um die Frage zu beantworten, welcher der beiden Bots besser im Spiel abschneidet, wurde ein Turnier für die jeweiligen Agenten ausgeführt. Um deutliche Werte zu erlangen, wurde das Turnier mit je 1000 Spielen in einer Startaufstellung und gespiegelter Aufstellung durchgeführt. Die erhobenen Statistiken weisen einen statistisch signifikanten Unterschied in den Gewinnzahlen der beiden Bots auf, wobei der erweiterte A* Agent die meisten Spiele für sich entscheiden konnte. Die Statistische Signifikanz lässt sich durch die lokale Optimalität sowie das Up-to-Date-Prinzip des A* erklären, was bei Anwendung des TSP Algorithmus wiederum zum Ändern des globalen Optimums führt und so keine annähernd gute Lösung garantiert werden kann.
+![](https://i.imgur.com/kYQBXFf.png)
