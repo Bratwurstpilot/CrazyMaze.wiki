@@ -6,3 +6,6 @@ Erstellung eines Videospiels mit dem Thema Wegfindung mit Seitenkriterien und Im
 ## Wiki
 * [Das Spiel](https://github.com/Bratwurstpilot/CrazyMaze/wiki/Das-Spiel)
 * [Algorithmus: Erweiterter A*](https://github.com/Bratwurstpilot/CrazyMaze/wiki/Algorithmus:-A*-(A-Star))
+* [Algorithmus: Travelling Salesman Problem](https://github.com/Bratwurstpilot/CrazyMaze/wiki/Algorithmus:-Travelling-Salesman-Problem)
+* [Eigener Algorithmus](https://github.com/Bratwurstpilot/CrazyMaze/wiki/Eigener-Algorithmus)
+* [Statistische Auswertung](https://github.com/Bratwurstpilot/CrazyMaze/wiki/Statistische-Auswertung)
