@@ -1,7 +1,6 @@
 # Wie funktioniert das Spiel
 
 ## Grundprinzip
-Grundprinzip
 "Crazy Maze" ist ein Labyrinthspiel, das in Python mit dem Pygame-Framework entwickelt wurde. Das Ziel des Spiels ist es, das Labyrinth zu durchqueren, Münzen zu sammeln und den Startpunkt des Gegners zu erreichen. Spieler können auch optional Teleporter nutzen, um sich im Labyrinth zu bewegen.
 ![](https://i.imgur.com/yd4ZA38.png)
 
