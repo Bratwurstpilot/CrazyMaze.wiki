@@ -1,6 +1,6 @@
 # Algorithmus: Erweiterter A*
 
-![Echse](https://freeimage.host/i/J6hrM8b)
+![](https://ibb.co/KjNBzCB)
 
 ## Grundprinzip
 
