@@ -13,6 +13,12 @@ Im Labyrinth sind Münzen verteilt, die die Spieler sammeln können. Der erste S
 Teleporter: Spieler haben die Möglichkeit, Teleporter im Labyrinth zu nutzen, um sich schneller fortzubewegen. Die Nutzung der Teleporter ist optional und erfordert strategisches Denken.
 ### Bots: 
 Neben menschlichen Spielern kann man auch gegen Bots antreten. Man kann auch Bots gegen Bots spielen lassen.
+
+## Tournament
+
+Beim Tournament Modus kann man 2 verschiedene Bots mehrere Runden gegeneinander spielen lassen.
+Diese kann man in 10er, 50er und 100er Schritten erweitern. Dieser wurde genutzt um die Bots statistisch auszuwerten.
+
 ## Funktionsweise
 ### Python und Pygame: 
 Das Spiel wurde mithilfe der Programmiersprache Python und des Pygame-Frameworks entwickelt, was eine einfache Entwicklung und eine ansprechende Grafik ermöglicht.
