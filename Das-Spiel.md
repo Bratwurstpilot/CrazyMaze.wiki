@@ -17,7 +17,7 @@ Neben menschlichen Spielern kann man auch gegen Bots antreten. Man kann auch Bot
 ## Tournament
 
 Beim Tournament Modus kann man 2 verschiedene Bots mehrere Runden gegeneinander spielen lassen.
-Diese kann man in 10er, 50er und 100er Schritten erweitern. Dieser wurde genutzt um die Bots statistisch auszuwerten.
+Die Runden kann man in 10er, 50er und 100er Schritten erweitern. Dieser wurde genutzt um die Bots statistisch auszuwerten.
 
 ## Funktionsweise
 ### Python und Pygame: 
