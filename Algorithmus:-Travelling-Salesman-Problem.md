@@ -1,5 +1,7 @@
 # Algorithmus: Travelling Salesman Problem
 
+![](https://i.imgur.com/9FP70IW.png)
+
 ## Grundprinzip 
 
 Der TSP-Solver Bot spannt das Labyrinth als Graphproblem des Travelling Salesman Problem (TSP) auf. Aufgrund der NP-Vollständigkeit des TSP ist eine naiv generierte Lösung ein nicht performanter Ansatz, der in seiner Komplexität exponentiell ansteigt. Um eine Lösung performant zu erzeugen, wird hierbei ein evolutionärer Algorithmus benutzt. Dieser ist in der Spielversion mit den Standardeinstellungen von 300 Iterationen und einer Populationsgröße von 300 sowie Turnierselektion und uniform ordnungsbasiertem Crossover ausgestattet. Als Metrik für den Abstand zwischen POI‘s können die A* und Manhattan Distanz verwendet werden. Nach Ablauf der Epochen steht der Pfad fest und wird während des Spiels abgearbeitet.
