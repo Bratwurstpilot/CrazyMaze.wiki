@@ -1,5 +1,7 @@
 # Algorithmus: Erweiterter A*
 
+![](https://ibb.co/KjNBzCB)
+
 ## Grundprinzip
 
 Der verbesserte A* Algorithmus ist einer der beiden Basis Algorithmen in Crazymaze. Wie bei allen Algorithmen soll hierbei eine Agenten Basisklasse benutzt werden. Nach dem Setup durchläuft der A* eine Metrik-basierte Suche durch alle Points of Interest im Labyrinth (Münzen und Zielpunkt). Der metrisch beste POI wird hierbei über einen Greedy-Ansatz als nächstes Ziel angenommen. Nach Auswahl des Zielpunkts wird der A* Algorithmus von der derzeitigen bis zur Zielposition ausgeführt und der Pfad durchlaufen.
