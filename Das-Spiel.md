@@ -10,7 +10,7 @@ Das Ziel jedes Spielers ist es, das Labyrinth zu durchqueren und den Startpunkt 
 ### Münzen: 
 Im Labyrinth sind Münzen verteilt, die die Spieler sammeln können. Der erste Spieler, der eine Münze erreicht, erhält Bonusmünzen.
 ### Teleporter: 
-Spieler haben die Möglichkeit, Teleporter im Labyrinth zu nutzen, um sich schneller fortzubewegen. Die Nutzung der Teleporter ist optional und erfordert strategisches Denken.
+Spieler haben die Möglichkeit, Teleporter im Labyrinth zu nutzen, um sich schneller fortzubewegen. Die Nutzung der Teleporter ist optional und erfordert strategisches Denken. (Spieler links: Leertaste, Spieler rechts: Taste T)
 ### Bots: 
 Neben menschlichen Spielern kann man auch gegen Bots antreten. Man kann auch Bots gegen Bots spielen lassen.
 
