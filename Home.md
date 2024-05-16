@@ -6,6 +6,7 @@ Erstellung eines Videospiels mit dem Thema Wegfindung mit Seitenkriterien und Im
 Die statistische Auswertung hat signifikant bessere Ergebnisse bei dem A* Algorithmus ergeben. Somit ist die Lösung mit besserer Performance auch die Lösung mit deutlich besseren Ergebniswerten.
 ## Wiki
 * [Das Spiel](https://github.com/Bratwurstpilot/CrazyMaze/wiki/Das-Spiel)
+* [Wie startet man das Spiel?](https://github.com/Bratwurstpilot/CrazyMaze/wiki/Wie-startet-man-das-Spiel%3F)
 * [Algorithmus: Erweiterter A*](https://github.com/Bratwurstpilot/CrazyMaze/wiki/Algorithmus:-A*-(A-Star))
 * [Algorithmus: Travelling Salesman Problem](https://github.com/Bratwurstpilot/CrazyMaze/wiki/Algorithmus:-Travelling-Salesman-Problem)
 * [Eigener Algorithmus](https://github.com/Bratwurstpilot/CrazyMaze/wiki/Eigener-Algorithmus)
