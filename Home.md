@@ -1,9 +1,9 @@
 # Software Projekt "Crazy Maze"
 Willkommen beim Wiki von dem Projekt "Crazy Maze".
 ## Ziel
-Erstellung eines Videospiels mit dem Thema Wegfindung mit Seitenkriterien und Implementierung zweier Wegfindungs Algorithmen die statistisch ausgewertet werden.
+Erstellung eines Videospiels mit dem Thema Wegfindung mit Seitenkriterien und Implementierung zweier Wegfindungs Algorithmen die statistisch ausgewertet werden. Hierbei wurde ein erweiterter A* Algorithmus, sowie ein aufwändigerer, unkonventioneller Wegfindungsalgorithmus, über einen evolutionären Algorithmus, angestrebt.
 ## Ergebnisse
-Es wurden anfangs der A* Star Algorithmus und der TSP(Travelling Sales Problem) Solver implementiert. Diese wurden gegeneinander in mehreren Runden getestet und ausgewertet. Bei den Testspielen ist herausgekommen, dass der A* besser performt als der TSP Solver.
+Die statistische Auswertung hat signifikant bessere Ergebnisse bei dem A* Algorithmus ergeben. Somit ist die Lösung mit besserer Performance auch die Lösung mit deutlich besseren Ergebniswerten.
 ## Wiki
 * [Das Spiel](https://github.com/Bratwurstpilot/CrazyMaze/wiki/Das-Spiel)
 * [Algorithmus: Erweiterter A*](https://github.com/Bratwurstpilot/CrazyMaze/wiki/Algorithmus:-A*-(A-Star))
